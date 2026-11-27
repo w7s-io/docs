@@ -198,13 +198,13 @@ await env.W7S_QUEUE.fetch(
 
 The live pair is:
 
-- Producer: [`w7s-io/example-queue-producer`](https://github.com/w7s-io/example-queue-producer), served at [`w7s-io.w7s.cloud/example-queue-producer`](https://w7s-io.w7s.cloud/example-queue-producer/)
-- Consumer: [`w7s-io/example-queue-consumer`](https://github.com/w7s-io/example-queue-consumer), served at [`w7s-io.w7s.cloud/example-queue-consumer`](https://w7s-io.w7s.cloud/example-queue-consumer/)
+- Producer: [`w7s-io/example-queue-producer`](https://github.com/w7s-io/example-queue-producer), served at [`w7s-io.w7s.io/example-queue-producer`](https://w7s-io.w7s.io/example-queue-producer/)
+- Consumer: [`w7s-io/example-queue-consumer`](https://github.com/w7s-io/example-queue-consumer), served at [`w7s-io.w7s.io/example-queue-consumer`](https://w7s-io.w7s.io/example-queue-consumer/)
 
 Try the producer:
 
 ```sh
-curl -X POST "https://w7s-io.w7s.cloud/example-queue-producer/enqueue?text=hello"
+curl -X POST "https://w7s-io.w7s.io/example-queue-producer/enqueue?text=hello"
 ```
 
 The response includes a `checkDeliveryAt` URL. Queue delivery is asynchronous, so poll that URL until the consumer has processed the message.

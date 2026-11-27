@@ -21,10 +21,10 @@ The API does not mutate infrastructure. To change infrastructure, update `w7s.js
 Public discovery documents:
 
 ```text
-GET https://w7s.cloud/agent.json
-GET https://w7s.cloud/.well-known/agent.json
-GET https://w7s.cloud/api/v1/agent/openapi.json
-GET https://w7s.cloud/api/v1/agent/manifest-schema
+GET https://w7s.io/agent.json
+GET https://w7s.io/.well-known/agent.json
+GET https://w7s.io/api/v1/agent/openapi.json
+GET https://w7s.io/api/v1/agent/manifest-schema
 ```
 
 `agent.json` describes the W7S service, GitHub OIDC authentication, read-only actions, endpoint templates, and docs links.
@@ -44,21 +44,21 @@ The token must be authorized for the requested `<owner>/<repo>`.
 Read consolidated infrastructure state:
 
 ```text
-GET https://w7s.cloud/api/v1/agent/repos/<owner>/<repo>?environment=production
+GET https://w7s.io/api/v1/agent/repos/<owner>/<repo>?environment=production
 ```
 
 Drill down:
 
 ```text
-GET https://w7s.cloud/api/v1/agent/repos/<owner>/<repo>/deployments
-GET https://w7s.cloud/api/v1/agent/repos/<owner>/<repo>/resources?environment=production
-GET https://w7s.cloud/api/v1/agent/repos/<owner>/<repo>/routes?environment=production
+GET https://w7s.io/api/v1/agent/repos/<owner>/<repo>/deployments
+GET https://w7s.io/api/v1/agent/repos/<owner>/<repo>/resources?environment=production
+GET https://w7s.io/api/v1/agent/repos/<owner>/<repo>/routes?environment=production
 ```
 
 Example:
 
 ```sh
-curl "https://w7s.cloud/api/v1/agent/repos/w7s-io/demo?environment=production" \
+curl "https://w7s.io/api/v1/agent/repos/w7s-io/demo?environment=production" \
   -H "Authorization: Bearer $GITHUB_ACTIONS_OIDC_TOKEN"
 ```
 

@@ -4,7 +4,7 @@ title: Self Host W7S
 description: Run your own W7S cloud on Cloudflare.
 ---
 
-W7S is open source. The hosted `w7s.cloud` service is one deployment of the W7S core Worker, and you can run the same core on your own Cloudflare account and domain.
+W7S is open source. The hosted `w7s.io` service is one deployment of the W7S core Worker, and you can run the same core on your own Cloudflare account and domain.
 
 Self-hosting gives you the same deployment model:
 
@@ -15,7 +15,7 @@ https://<github-owner>.<your-domain>/<repo>/
 The public hosted service uses:
 
 ```text
-https://<github-owner>.w7s.cloud/<repo>/
+https://<github-owner>.w7s.io/<repo>/
 ```
 
 Your self-hosted cloud uses the same GitHub-token authorization model, the same `w7s-io/w7s-cloud@v1` deploy action, and the same app repository layout.

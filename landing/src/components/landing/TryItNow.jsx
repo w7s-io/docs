@@ -17,7 +17,7 @@ const OUTPUT = [
   "› Provisioning edge runtime...",
   "› ✓ Deployed in 28.4s",
   "",
-  "  https://<your-github>.w7s.cloud/nodepad",
+  "  https://<your-github>.w7s.io/nodepad",
 ];
 
 export default function TryItNow() {
@@ -98,12 +98,12 @@ export default function TryItNow() {
                   className={
                     line.includes("✓")
                       ? "text-amber-400"
-                      : line.includes("w7s.cloud")
+                      : line.includes("w7s.io")
                         ? "text-amber-400 font-semibold pl-2"
                         : "text-zinc-500"
                   }
                 >
-                  {line.includes("w7s.cloud") ? (
+                  {line.includes("w7s.io") ? (
                     <>
                       {"  https://<your-github>."}
                       <W7SCloudLink className="text-amber-400 hover:text-amber-300 underline underline-offset-4" />

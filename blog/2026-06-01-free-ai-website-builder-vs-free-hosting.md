@@ -113,24 +113,24 @@ github.com/acme/free-ai-site
 deploys from `main` or `master` to:
 
 ```text
-https://acme.w7s.cloud/free-ai-site/
+https://acme.w7s.io/free-ai-site/
 ```
 
 If you push a branch named `test/new-copy`, W7S serves that branch environment at:
 
 ```text
-https://test-new-copy--acme.w7s.cloud/free-ai-site/
+https://test-new-copy--acme.w7s.io/free-ai-site/
 ```
 
 If your repository is named the same as the owner, such as `github.com/acme/acme`, it can serve the owner root:
 
 ```text
-https://acme.w7s.cloud/
+https://acme.w7s.io/
 ```
 
 Those routing rules are covered in [URLs And Routing](/docs/urls-and-routing/). The deployment workflow itself is covered in [Deploy From GitHub](/docs/deploy-from-github/).
 
-## What If You Do Not Want a w7s.cloud Domain?
+## What If You Do Not Want a w7s.io Domain?
 
 Use a custom domain when the site is ready for customers.
 
@@ -145,7 +145,7 @@ Then add DNS for that hostname:
 ```text
 Type: CNAME
 Name: www
-Target: w7s.cloud
+Target: w7s.io
 Proxy: enabled
 ```
 

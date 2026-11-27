@@ -9,7 +9,7 @@ Most users should deploy with `w7s-io/w7s-cloud@v1`. The deploy action calls the
 ## Endpoint
 
 ```text
-POST https://w7s.cloud/api/v1/deploy
+POST https://w7s.io/api/v1/deploy
 ```
 
 The request body is a zip archive.
@@ -37,7 +37,7 @@ The official GitHub Action writes these headers from `w7s.json` and the workflow
 
 ## Authentication
 
-W7S authenticates deploys with a GitHub Actions OIDC JWT. The token must be issued by `https://token.actions.githubusercontent.com`, use `w7s.cloud`, `https://w7s.cloud`, or the default GitHub owner URL as the audience, and include a `repository` claim matching `x-github-repository`.
+W7S authenticates deploys with a GitHub Actions OIDC JWT. The token must be issued by `https://token.actions.githubusercontent.com`, use `w7s.io`, `https://w7s.io`, or the default GitHub owner URL as the audience, and include a `repository` claim matching `x-github-repository`.
 
 Workflows must grant OIDC token access:
 
@@ -65,19 +65,19 @@ Environment names are DNS-safe. W7S lowercases the branch or explicit override, 
 Production deployments are served from the owner host:
 
 ```text
-https://<owner>.w7s.cloud/<repo>/
+https://<owner>.w7s.io/<repo>/
 ```
 
 Non-production branch deployments are served from a branch-prefixed host:
 
 ```text
-https://<branch-environment>--<owner>.w7s.cloud/<repo>/
+https://<branch-environment>--<owner>.w7s.io/<repo>/
 ```
 
 For example, branch `feature/API.v2_test` becomes environment `feature-api-v2-test`:
 
 ```text
-https://feature-api-v2-test--owner.w7s.cloud/repo/
+https://feature-api-v2-test--owner.w7s.io/repo/
 ```
 
 You can override the environment with either:
@@ -215,14 +215,14 @@ See [Storage Bindings](./storage-bindings.md), [Backend AI](./backend-ai.md), [B
 W7S also exposes per-app daily usage rollups with daily limits and warning thresholds:
 
 ```text
-GET https://w7s.cloud/api/v1/usage/<owner>/<repo>?date=YYYY-MM-DD
+GET https://w7s.io/api/v1/usage/<owner>/<repo>?date=YYYY-MM-DD
 Authorization: Bearer <github-actions-oidc-token>
 ```
 
 Effective limit policies are available without usage counters:
 
 ```text
-GET https://w7s.cloud/api/v1/limits/<owner>/<repo>
+GET https://w7s.io/api/v1/limits/<owner>/<repo>
 Authorization: Bearer <github-actions-oidc-token>
 ```
 

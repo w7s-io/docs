@@ -95,8 +95,8 @@ Kubernetes separates pods from Services and exposes traffic through Service and 
 W7S uses repository identity:
 
 ```text
-https://acme.w7s.cloud/checkout/
-https://feature-payments--acme.w7s.cloud/checkout/
+https://acme.w7s.io/checkout/
+https://feature-payments--acme.w7s.io/checkout/
 ```
 
 Internal service calls use Backend RPC:

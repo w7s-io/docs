@@ -1,6 +1,6 @@
 # W7S Docs
 
-Public documentation for W7S, the open source platform that powers `w7s.cloud`.
+Public documentation for W7S, the open source platform that powers `w7s.io`.
 
 ## Development
 
@@ -18,7 +18,7 @@ npm run check
 
 The build output is deployed through W7S from the `build/` directory. The site is available at:
 
-- `https://w7s-io.w7s.cloud/docs/`
+- `https://w7s-io.w7s.io/docs/`
 - `https://w7s.io/`
 - `https://w7s.io/docs/`
 - `https://www.w7s.io/` redirects to `https://w7s.io/`

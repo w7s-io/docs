@@ -122,8 +122,8 @@ Raw Workers need names, routes, domains, and environment conventions. Different 
 W7S derives the default app identity from GitHub:
 
 ```text
-github.com/acme/docs -> https://acme.w7s.cloud/docs/
-github.com/acme/api  -> https://acme.w7s.cloud/api/
+github.com/acme/docs -> https://acme.w7s.io/docs/
+github.com/acme/api  -> https://acme.w7s.io/api/
 ```
 
 Branch environments get branch-prefixed hosts. Custom domains can be declared in a [`CNAME`](https://w7s.io/docs/custom-domains/) file and authorized through DNS.

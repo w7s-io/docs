@@ -25,12 +25,12 @@ This starts:
 
 - a small backend dev server on `127.0.0.1:5179`;
 - `w7s-local` on `127.0.0.1:8789`;
-- a W7S-shaped app at `http://acme.local.w7s.cloud:8789/rpc-client/`.
+- a W7S-shaped app at `http://acme.local.w7s.io:8789/rpc-client/`.
 
 Call the client:
 
 ```sh
-curl -H "host: acme.local.w7s.cloud" \
+curl -H "host: acme.local.w7s.io" \
   http://127.0.0.1:8789/rpc-client/datetime
 ```
 

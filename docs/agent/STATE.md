@@ -2,7 +2,7 @@
 
 ## Current State
 
-- 2026-11-13: corrected the custom-domain DNS target to `w7s.cloud` across the guide, landing page, and blog content. This documentation correction does not change DNS or hostname provisioning.
+- 2026-11-27: `w7s.io` is the canonical W7S control-plane and default app domain. Developer documentation, examples, and DNS targets use it exclusively. `w7s.cloud` remains a temporary compatibility domain managed by W7S Core.
 
 - `/home/gnu/docs` is the public `w7s-io/docs` Docusaurus repository for `w7s.io/docs`.
 - The docs now include a first-class Email Bindings page for W7S native backends.

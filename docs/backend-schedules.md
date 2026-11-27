@@ -143,4 +143,4 @@ Schedules are scoped to the deployment environment. A production deploy and a br
 
 W7S stores schedule mappings in its deployment state and removes stale mappings when the app is redeployed.
 
-The live example is served at [`w7s-io.w7s.cloud/example-schedules`](https://w7s-io.w7s.cloud/example-schedules/). Check the latest delivered tick at [`/last`](https://w7s-io.w7s.cloud/example-schedules/last).
+The live example is served at [`w7s-io.w7s.io/example-schedules`](https://w7s-io.w7s.io/example-schedules/). Check the latest delivered tick at [`/last`](https://w7s-io.w7s.io/example-schedules/last).

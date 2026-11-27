@@ -143,28 +143,28 @@ github.com/acme/bookkeeping-site
 then the production deployment from `main` or `master` is served at:
 
 ```text
-https://acme.w7s.cloud/bookkeeping-site/
+https://acme.w7s.io/bookkeeping-site/
 ```
 
 If you deploy a branch, W7S creates a branch environment. A branch named `feature/new-homepage` becomes `feature-new-homepage`, so the branch deploy is served at:
 
 ```text
-https://feature-new-homepage--acme.w7s.cloud/bookkeeping-site/
+https://feature-new-homepage--acme.w7s.io/bookkeeping-site/
 ```
 
 There is one special case: if the repository has the same name as the GitHub owner, such as `github.com/acme/acme`, it can serve the owner root:
 
 ```text
-https://acme.w7s.cloud/
+https://acme.w7s.io/
 ```
 
 That means a beginner does not need to choose a platform project name first. The GitHub owner and repository already define the default W7S URL. See [URLs And Routing](/docs/urls-and-routing/) for the full mapping rules and [Deploy From GitHub](/docs/deploy-from-github/) for the workflow.
 
 ## Adding Your Own Domain
 
-The default `w7s.cloud` URL is useful immediately, but most business websites eventually use their own domain.
+The default `w7s.io` URL is useful immediately, but most business websites eventually use their own domain.
 
-To serve the same deployment from a non-`w7s.cloud` hostname, add a [`CNAME`](https://w7s.io/docs/custom-domains/) file to the deployed files:
+To serve the same deployment from a non-`w7s.io` hostname, add a [`CNAME`](https://w7s.io/docs/custom-domains/) file to the deployed files:
 
 ```text title="CNAME"
 www.example.com
@@ -177,7 +177,7 @@ Then create DNS for that hostname and point it at W7S:
 ```text
 Type: CNAME
 Name: www
-Target: w7s.cloud
+Target: w7s.io
 Proxy: enabled
 ```
 

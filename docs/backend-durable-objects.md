@@ -67,7 +67,7 @@ W7S automatically creates newly declared persistent classes. It does not automat
 
 ## Live example
 
-- App: [`w7s-io.w7s.cloud/example-durable-counter`](https://w7s-io.w7s.cloud/example-durable-counter/)
-- Current value: [`/value`](https://w7s-io.w7s.cloud/example-durable-counter/value)
+- App: [`w7s-io.w7s.io/example-durable-counter`](https://w7s-io.w7s.io/example-durable-counter/)
+- Current value: [`/value`](https://w7s-io.w7s.io/example-durable-counter/value)
 
 The example workflow reads the current counter, increments it twice, and verifies the new value after deploy. That proves the stateful binding works and state persists across W7S redeploys.

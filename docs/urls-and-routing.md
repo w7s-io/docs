@@ -4,7 +4,7 @@ title: URLs And Routing
 description: How W7S maps GitHub repositories to public URLs.
 ---
 
-W7S maps GitHub repositories to public URLs on `w7s.cloud`.
+W7S maps GitHub repositories to public URLs on `w7s.io`.
 
 ## Repository paths
 
@@ -17,13 +17,13 @@ github.com/owner/repo
 is served at:
 
 ```text
-https://owner.w7s.cloud/repo/
+https://owner.w7s.io/repo/
 ```
 
 Example:
 
 ```text
-https://w7s-io.w7s.cloud/docs/
+https://w7s-io.w7s.io/docs/
 ```
 
 ## Branch environments
@@ -31,14 +31,14 @@ https://w7s-io.w7s.cloud/docs/
 `main` and `master` deploy to `production`, which uses the owner host. Other branches deploy to a branch environment and use a branch-prefixed host:
 
 ```text
-https://<branch-environment>--owner.w7s.cloud/repo/
+https://<branch-environment>--owner.w7s.io/repo/
 ```
 
 The branch environment is DNS-safe. W7S lowercases the branch name, replaces runs of characters outside `a-z`, `0-9`, and `-` with `-`, collapses repeated hyphens, trims leading/trailing hyphens, and caps the result at 63 characters. For example:
 
 ```text
 feature/API.v2_test -> feature-api-v2-test
-https://feature-api-v2-test--owner.w7s.cloud/repo/
+https://feature-api-v2-test--owner.w7s.io/repo/
 ```
 
 ## Owner roots
@@ -52,7 +52,7 @@ github.com/owner/owner
 it can serve the owner root:
 
 ```text
-https://owner.w7s.cloud/
+https://owner.w7s.io/
 ```
 
 This is useful for personal or organization homepages.
@@ -64,7 +64,7 @@ When W7S cannot find a deployment for a requested owner or repository path, it s
 For example:
 
 ```text
-https://sadasant.w7s.cloud/example/
+https://sadasant.w7s.io/example/
 ```
 
 points at:
@@ -76,7 +76,7 @@ https://github.com/sadasant/example
 ## Custom-domain only routing
 
 If your deployment has a [`CNAME`](https://w7s.io/docs/custom-domains/) custom domain, you can disable the default
-`w7s.cloud` route:
+`w7s.io` route:
 
 ```json title="w7s.json"
 {
@@ -102,5 +102,5 @@ https://app.example.com/
 instead of also being reachable at:
 
 ```text
-https://owner.w7s.cloud/repo/
+https://owner.w7s.io/repo/
 ```

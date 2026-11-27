@@ -6,7 +6,7 @@ description: Estimate W7S monthly usage from traffic, storage, queues, logs, and
 
 import PricingCalculator from '@site/src/components/PricingCalculator';
 
-[w7s.cloud](https://w7s.cloud/) is free to start. You do not need a W7S account, a credit card, or a separate cloud setup to deploy through the hosted service.
+[w7s.io](https://w7s.io/) is free to start. You do not need a W7S account, a credit card, or a separate cloud setup to deploy through the hosted service.
 
 The hosted service is still intentionally simple: small apps can deploy, test, demo, and share before billing matters. When an app starts getting meaningful traffic, the model should be usage-based instead of a mandatory subscription just to keep the app online.
 
@@ -16,7 +16,7 @@ The serverless DB is part of that model. If an app uses the [W7S serverless data
 
 ## How To Read This
 
-The calculator estimates monthly W7S usage from traffic, storage, queues, logs, and stateful backend features. It also includes W7S platform overhead for routing, usage enforcement, usage counters, log handling, and other control-plane work. It is useful for planning, quota design, and understanding which features multiply cost. It is not a final hosted [w7s.cloud](https://w7s.cloud/) bill.
+The calculator estimates monthly W7S usage from traffic, storage, queues, logs, and stateful backend features. It also includes W7S platform overhead for routing, usage enforcement, usage counters, log handling, and other control-plane work. It is useful for planning, quota design, and understanding which features multiply cost. It is not a final hosted [w7s.io](https://w7s.io/) bill.
 
 Pick a startup stage first. Each stage sets the sliders to a common traffic and infrastructure shape, and every slider uses whole-number values. The `Free tier` stage is the included baseline and should estimate `$0.00`. Higher stages show billable overage above that baseline.
 

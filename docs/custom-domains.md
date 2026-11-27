@@ -42,7 +42,7 @@ For a subdomain, create a proxied [CNAME](https://w7s.io/docs/custom-domains/):
 ```text
 Type: CNAME
 Name: fullstack-example
-Target: w7s.cloud
+Target: w7s.io
 Proxy: enabled
 ```
 
@@ -51,7 +51,7 @@ For a branch custom domain, create the branch-prefixed DNS record too:
 ```text
 Type: CNAME
 Name: dev--fullstack-example
-Target: w7s.cloud
+Target: w7s.io
 Proxy: enabled
 ```
 
@@ -60,7 +60,7 @@ For a path route such as `omattic.com/compress-video`, point only the hostname a
 ```text
 Type: CNAME
 Name: @
-Target: w7s.cloud
+Target: w7s.io
 Proxy: enabled
 ```
 
@@ -88,7 +88,7 @@ If multiple repositories try to claim the same hostname, the TXT allowlist decid
 
 ## Custom-domain only
 
-By default, W7S serves a deployment from both its default `w7s.cloud` URL and
+By default, W7S serves a deployment from both its default `w7s.io` URL and
 any custom domain declared in [`CNAME`](https://w7s.io/docs/custom-domains/).
 
 For production apps that should only be reachable from your own hostname, add
@@ -103,7 +103,7 @@ For production apps that should only be reachable from your own hostname, add
 ```
 
 With this setting, the deployment must include a [`CNAME`](https://w7s.io/docs/custom-domains/) file and at least one
-custom domain must attach successfully. Requests to the default `w7s.cloud` URL
+custom domain must attach successfully. Requests to the default `w7s.io` URL
 will behave as if the deployment is not present.
 
 This is recommended when you want one canonical origin for cookies, browser

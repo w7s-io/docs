@@ -73,7 +73,7 @@ That model is powerful because Vercel has a broad product surface. It also means
 
 The W7S pricing page is built around an estimator rather than a simple plan grid.
 
-The hosted service is free to start. You do not need a W7S account, a credit card, or a separate cloud setup to deploy through `w7s.cloud`. Small apps can deploy, test, demo, and share before billing matters.
+The hosted service is free to start. You do not need a W7S account, a credit card, or a separate cloud setup to deploy through `w7s.io`. Small apps can deploy, test, demo, and share before billing matters.
 
 When an app starts getting meaningful traffic, W7S is designed to price usage rather than require a subscription just to keep the app online.
 

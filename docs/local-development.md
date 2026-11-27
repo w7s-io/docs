@@ -37,19 +37,19 @@ The local router listens on `127.0.0.1:8787` by default and prints the W7S-shape
 Production environment:
 
 ```text
-http://<owner>.local.w7s.cloud:8787/<repo>/
+http://<owner>.local.w7s.io:8787/<repo>/
 ```
 
 Branch or named environment:
 
 ```text
-http://<environment>--<owner>.local.w7s.cloud:8787/<repo>/
+http://<environment>--<owner>.local.w7s.io:8787/<repo>/
 ```
 
-If local DNS for `local.w7s.cloud` is not available, send the host header yourself:
+If local DNS for `local.w7s.io` is not available, send the host header yourself:
 
 ```sh
-curl -H "host: acme.local.w7s.cloud" http://127.0.0.1:8787/app/
+curl -H "host: acme.local.w7s.io" http://127.0.0.1:8787/app/
 ```
 
 `w7s-local` also accepts direct `127.0.0.1` requests as a fallback, which is useful when one local repo calls another local repo on a different port.
@@ -61,7 +61,7 @@ curl -H "host: acme.local.w7s.cloud" http://127.0.0.1:8787/app/
 --owner <slug>           GitHub owner/org slug. Inferred from git remote when possible.
 --repo <slug>            GitHub repo slug. Inferred from package.json or cwd.
 --environment <name>     W7S environment. Defaults to production.
---base-domain <domain>   Local W7S base domain. Defaults to local.w7s.cloud.
+--base-domain <domain>   Local W7S base domain. Defaults to local.w7s.io.
 --port <port>            Local workerd HTTP port. Defaults to 8787.
 --frontend <dir>         Static output directory. Auto-detected by W7S conventions.
 --backend <url>          Backend/dev server origin to proxy after stripping the repo prefix.
@@ -132,7 +132,7 @@ npm run local
 Call the client through its local W7S router:
 
 ```sh
-curl -H "host: acme.local.w7s.cloud" \
+curl -H "host: acme.local.w7s.io" \
   http://127.0.0.1:8789/rpc-client/datetime
 ```
 

@@ -3,12 +3,12 @@ export default function W7SCloudLink({
 }) {
   return (
     <a
-      href="https://w7s.cloud/"
+      href="https://w7s.io/"
       target="_blank"
       rel="noopener noreferrer"
       className={className}
     >
-      w7s.cloud
+      w7s.io
     </a>
   );
 }

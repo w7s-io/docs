@@ -107,7 +107,7 @@ const TERMS_SECTIONS = [
   {
     title: "8. Tenant Isolation and Shared Domains",
     body: [
-      "Hosted W7S deployments may be served from organization subdomains under shared parent domains such as w7s.cloud. Each organization subdomain is treated as a separate tenant and a separate trust boundary.",
+      "Hosted W7S deployments may be served from organization subdomains under shared parent domains such as w7s.io. Each organization subdomain is treated as a separate tenant and a separate trust boundary.",
       "You must not set cookies, authentication state, authorization decisions, browser storage assumptions, or security controls that rely on trusting sibling subdomains or the shared parent domain.",
       "You are responsible for using host-only cookies, appropriate SameSite, Secure, and HttpOnly attributes, safe browser storage practices, content security policies, origin checks, CSRF protections, upload handling, and other application-level controls suitable for your deployment.",
       "W7S may remove, reject, rewrite, rate limit, or block traffic, headers, cookies, content, or deployments that appear to threaten tenant isolation, platform reliability, security, or legal compliance.",
@@ -191,7 +191,7 @@ const PRIVACY_SECTIONS = [
   {
     title: "1. Scope",
     body: [
-      `This Privacy Policy explains how ${COMPANY_NAME} collects and uses information when you visit w7s.io, read the documentation, use hosted W7S deployment services on w7s.cloud, call W7S APIs, or deploy through the W7S GitHub Action.`,
+      `This Privacy Policy explains how ${COMPANY_NAME} collects and uses information when you visit w7s.io, read the documentation, use hosted W7S deployment services on w7s.io, call W7S APIs, or deploy through the W7S GitHub Action.`,
       "If you self-host W7S on infrastructure you control, W7S does not receive that self-hosted deployment data unless you separately send it to a hosted W7S service.",
     ],
   },
@@ -286,7 +286,7 @@ const LEGAL_PAGES = {
     description:
       "The public terms for using W7S websites, hosted deploys, APIs, GitHub Action integrations, and related services.",
     intro: [
-      `${COMPANY_NAME} ("W7S", "we", "us", or "our") operates w7s.io, w7s.cloud, and the hosted W7S services. These Terms of Service ("Terms") govern your access to and use of W7S websites, documentation, hosted deployment endpoints, APIs, GitHub Actions integrations, and related services (collectively, the "Service").`,
+      `${COMPANY_NAME} ("W7S", "we", "us", or "our") operates w7s.io, w7s.io, and the hosted W7S services. These Terms of Service ("Terms") govern your access to and use of W7S websites, documentation, hosted deployment endpoints, APIs, GitHub Actions integrations, and related services (collectively, the "Service").`,
       "By using the Service, you agree to these Terms. If you are using the Service on behalf of a company or organization, you represent that you have the authority to bind that entity to these Terms. If you do not agree to these Terms, do not use the Service.",
     ],
     icon: FileText,

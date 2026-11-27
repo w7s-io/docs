@@ -144,26 +144,26 @@ github.com/acme/bookkeeping
 and you deploy from `main` or `master`, the live site is:
 
 ```text
-https://acme.w7s.cloud/bookkeeping/
+https://acme.w7s.io/bookkeeping/
 ```
 
 If you deploy from a branch, W7S creates a branch environment. A branch named `feature/contact-form` becomes `feature-contact-form`, so the branch URL is:
 
 ```text
-https://feature-contact-form--acme.w7s.cloud/bookkeeping/
+https://feature-contact-form--acme.w7s.io/bookkeeping/
 ```
 
 If your GitHub owner and repo have the same name, such as `github.com/acme/acme`, the repo can serve the owner root:
 
 ```text
-https://acme.w7s.cloud/
+https://acme.w7s.io/
 ```
 
 The full mapping is in [URLs And Routing](/docs/urls-and-routing/). If the deploy fails because W7S cannot find a deployable frontend, check [Project Layouts](/docs/project-layouts/) and make sure the built site is in a supported output folder such as `dist/`, `build/`, or `out/`.
 
 ## Step 6: Add Your Own Domain
 
-The `w7s.cloud` URL is enough to test and share the site. For a production business site, use your own hostname.
+The `w7s.io` URL is enough to test and share the site. For a production business site, use your own hostname.
 
 Add a [`CNAME`](https://w7s.io/docs/custom-domains/) file to the site output:
 
@@ -178,7 +178,7 @@ Then create DNS:
 ```text
 Type: CNAME
 Name: www
-Target: w7s.cloud
+Target: w7s.io
 Proxy: enabled
 ```
 

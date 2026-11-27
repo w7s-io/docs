@@ -122,24 +122,24 @@ github.com/acme/ai-made-site
 then a production deploy from `main` or `master` is served at:
 
 ```text
-https://acme.w7s.cloud/ai-made-site/
+https://acme.w7s.io/ai-made-site/
 ```
 
 Branches get their own deploy environments. For example, a branch named `draft/new-services-page` becomes:
 
 ```text
-https://draft-new-services-page--acme.w7s.cloud/ai-made-site/
+https://draft-new-services-page--acme.w7s.io/ai-made-site/
 ```
 
 If the repository has the same name as the owner, such as `github.com/acme/acme`, it can serve:
 
 ```text
-https://acme.w7s.cloud/
+https://acme.w7s.io/
 ```
 
 So the repo-first path gives you a live URL without creating a separate hosting account or app project. See [Deploy From GitHub](/docs/deploy-from-github/) for the workflow and [URLs And Routing](/docs/urls-and-routing/) for the exact URL rules.
 
-## Moving From w7s.cloud to Your Own Domain
+## Moving From w7s.io to Your Own Domain
 
 You can keep the W7S deployment workflow and still use a normal business domain.
 
@@ -154,7 +154,7 @@ Then create a DNS [CNAME](https://w7s.io/docs/custom-domains/) that points to W7
 ```text
 Type: CNAME
 Name: www
-Target: w7s.cloud
+Target: w7s.io
 Proxy: enabled
 ```
 

@@ -22,7 +22,7 @@ The short version:
 | Question | Coolify | W7S |
 | --- | --- | --- |
 | What is it? | Self-hosted or managed control plane for deploying to your servers | GitHub-native deployment cloud for repo-shaped apps |
-| Who brings infrastructure? | You bring servers for deployed apps | `w7s.cloud` provides hosted runtime, or you self-host W7S as a platform |
+| Who brings infrastructure? | You bring servers for deployed apps | `w7s.io` provides hosted runtime, or you self-host W7S as a platform |
 | Main unit | App, service, database, server | GitHub owner/repo environment |
 | Runtime model | Containers and services on connected servers | Static assets plus JavaScript/TypeScript native backends and bindings |
 | Deployment control | Coolify dashboard and integrations | GitHub Actions workflow |

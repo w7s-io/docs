@@ -181,13 +181,13 @@ export default function Footer() {
                 <Github className="h-4 w-4" strokeWidth={1.5} /> github.com/w7s-io
               </a>
               <a
-                href="https://w7s.cloud/"
+                href="https://w7s.io/"
                 target="_blank"
                 rel="noopener noreferrer"
                 data-testid="footer-cloud"
                 className="inline-flex items-center gap-2 text-sm text-zinc-400 hover:text-amber-400 transition-colors font-mono"
               >
-                <Cloud className="h-4 w-4" strokeWidth={1.5} /> w7s.cloud
+                <Cloud className="h-4 w-4" strokeWidth={1.5} /> w7s.io
               </a>
               <a
                 href="https://w7s.io/docs/"

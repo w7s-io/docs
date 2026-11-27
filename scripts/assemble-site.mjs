@@ -378,7 +378,7 @@ W7S is for static frontends, JavaScript/TypeScript native backends, and fullstac
 
 Important notes:
 - Hosted W7S Cloud deploys use the \`w7s-io/w7s-cloud@v1\` GitHub Action.
-- Public hosted app URLs use \`https://<github-owner>.w7s.cloud/<repo-name>\`.
+- Public hosted app URLs use \`https://<github-owner>.w7s.io/<repo-name>\`.
 - Custom domains are declared with a \`CNAME\` file and DNS pointing at W7S.
 - The same open source core can be self-hosted.
 

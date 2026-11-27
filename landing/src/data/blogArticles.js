@@ -299,16 +299,16 @@ jobs:
       {
         heading: "What happens after it deploys",
         paragraphs: [
-          "W7S serves production deploys from a URL based on the GitHub owner and repository. A repo like github.com/acme/bookkeeping-site is served at https://acme.w7s.cloud/bookkeeping-site/ after a successful deploy from main or master.",
-          "Branch deploys get their own environment URL. For example, feature/new-homepage becomes feature-new-homepage, so the branch is served at https://feature-new-homepage--acme.w7s.cloud/bookkeeping-site/.",
-          "If the repository has the same name as the owner, such as github.com/acme/acme, it can serve the owner root at https://acme.w7s.cloud/."
+          "W7S serves production deploys from a URL based on the GitHub owner and repository. A repo like github.com/acme/bookkeeping-site is served at https://acme.w7s.io/bookkeeping-site/ after a successful deploy from main or master.",
+          "Branch deploys get their own environment URL. For example, feature/new-homepage becomes feature-new-homepage, so the branch is served at https://feature-new-homepage--acme.w7s.io/bookkeeping-site/.",
+          "If the repository has the same name as the owner, such as github.com/acme/acme, it can serve the owner root at https://acme.w7s.io/."
         ]
       },
       {
         heading: "Use your own domain",
         paragraphs: [
-          "The default w7s.cloud URL is useful for testing and sharing, but a production business site can use a normal domain. Add a [CNAME](https://w7s.io/docs/custom-domains/) file to the deployed output with a hostname like www.example.com.",
-          "Then create DNS for that hostname with a [CNAME](https://w7s.io/docs/custom-domains/) pointing to w7s.cloud. W7S also recommends a TXT allowlist, such as _w7s.example.com with the value acme/bookkeeping-site, so only that GitHub owner or repo can claim the hostname later.",
+          "The default w7s.io URL is useful for testing and sharing, but a production business site can use a normal domain. Add a [CNAME](https://w7s.io/docs/custom-domains/) file to the deployed output with a hostname like www.example.com.",
+          "Then create DNS for that hostname with a [CNAME](https://w7s.io/docs/custom-domains/) pointing to w7s.io. W7S also recommends a TXT allowlist, such as _w7s.example.com with the value acme/bookkeeping-site, so only that GitHub owner or repo can claim the hostname later.",
           "The W7S docs cover the exact steps in [Deploy From GitHub](/docs/deploy-from-github/), [URLs And Routing](/docs/urls-and-routing/), [Custom Domains](/docs/custom-domains/), and [Project Layouts](/docs/project-layouts/). The same repo can also grow later with backend routes, runtime values, storage bindings, queues, schedules, workflows, logs, and [usage checks](/docs/usage-accounting/)."
         ],
         codePath: "CNAME and DNS record",
@@ -318,7 +318,7 @@ www.example.com
 DNS
 Type: CNAME
 Name: www
-Target: w7s.cloud`
+Target: w7s.io`
       }
     ]
   },
@@ -358,15 +358,15 @@ Target: w7s.cloud`
       {
         heading: "The deployed URL is repo-based",
         paragraphs: [
-          "With W7S, the GitHub repository becomes the project identity. github.com/acme/landing-page deploys from main or master to https://acme.w7s.cloud/landing-page/.",
-          "Branches get separate URLs, so experiment/pricing-page becomes https://experiment-pricing-page--acme.w7s.cloud/landing-page/. A repo named the same as the owner, like github.com/acme/acme, can serve https://acme.w7s.cloud/.",
+          "With W7S, the GitHub repository becomes the project identity. github.com/acme/landing-page deploys from main or master to https://acme.w7s.io/landing-page/.",
+          "Branches get separate URLs, so experiment/pricing-page becomes https://experiment-pricing-page--acme.w7s.io/landing-page/. A repo named the same as the owner, like github.com/acme/acme, can serve https://acme.w7s.io/.",
           "That makes the default URL predictable before a new user even opens a hosting dashboard."
         ]
       },
       {
         heading: "Custom domains stay repo-first",
         paragraphs: [
-          "To use a non-w7s.cloud hostname, add a [CNAME](https://w7s.io/docs/custom-domains/) file to the deployed files and point the DNS [CNAME](https://w7s.io/docs/custom-domains/) at w7s.cloud.",
+          "To use a non-w7s.io hostname, add a [CNAME](https://w7s.io/docs/custom-domains/) file to the deployed files and point the DNS [CNAME](https://w7s.io/docs/custom-domains/) at w7s.io.",
           "For stronger ownership protection, add a TXT allowlist naming the GitHub owner or exact repo that is allowed to claim the hostname.",
           "Use the [Custom Domains](/docs/custom-domains/) docs for DNS setup, [URLs And Routing](/docs/urls-and-routing/) for the default W7S URL rules, and [Project Layouts](/docs/project-layouts/) to make sure the [CNAME](https://w7s.io/docs/custom-domains/) file is included in the deployed archive. The same repository can later add backend routes, storage, queues, schedules, workflows, logs, and [usage checks](/docs/usage-accounting/)."
         ]
@@ -409,15 +409,15 @@ Target: w7s.cloud`
       {
         heading: "What stays free after launch",
         paragraphs: [
-          "A W7S deploy from github.com/acme/free-ai-site is served at https://acme.w7s.cloud/free-ai-site/ when it deploys from main or master. Branches get separate URLs such as https://test-new-copy--acme.w7s.cloud/free-ai-site/.",
+          "A W7S deploy from github.com/acme/free-ai-site is served at https://acme.w7s.io/free-ai-site/ when it deploys from main or master. Branches get separate URLs such as https://test-new-copy--acme.w7s.io/free-ai-site/.",
           "That gives a beginner a real public URL without naming a separate app or creating a cloud project first.",
-          "If the repo is named the same as the owner, such as github.com/acme/acme, it can serve the owner root at https://acme.w7s.cloud/."
+          "If the repo is named the same as the owner, such as github.com/acme/acme, it can serve the owner root at https://acme.w7s.io/."
         ]
       },
       {
         heading: "Free hosting can still use a real domain",
         paragraphs: [
-          "When the site is ready for customers, add a [CNAME](https://w7s.io/docs/custom-domains/) file with a hostname like www.example.com and point that hostname to w7s.cloud in DNS.",
+          "When the site is ready for customers, add a [CNAME](https://w7s.io/docs/custom-domains/) file with a hostname like www.example.com and point that hostname to w7s.io in DNS.",
           "Add a TXT allowlist when you want to restrict future custom-domain claims to a GitHub owner or exact repo.",
           "Check [Custom Domains](/docs/custom-domains/) for DNS details, [Deploy From GitHub](/docs/deploy-from-github/) for the workflow, [URLs And Routing](/docs/urls-and-routing/) for the default URL, and [Deploy API](/docs/deploy-api/#free-tier-shape-caps) for current shape limits such as custom-domain count. If the project grows, the same repo can add backend routes, runtime values, storage, queues, schedules, workflows, logs, and [usage checks](/docs/usage-accounting/)."
         ]
@@ -457,15 +457,15 @@ Keep the files simple and easy to edit.`
       {
         heading: "Open the W7S URL",
         paragraphs: [
-          "After the workflow succeeds, the URL comes from the repo. github.com/acme/bookkeeping deploys from main or master to https://acme.w7s.cloud/bookkeeping/.",
-          "A branch named feature/contact-form deploys to https://feature-contact-form--acme.w7s.cloud/bookkeeping/. A repo named github.com/acme/acme can serve https://acme.w7s.cloud/.",
+          "After the workflow succeeds, the URL comes from the repo. github.com/acme/bookkeeping deploys from main or master to https://acme.w7s.io/bookkeeping/.",
+          "A branch named feature/contact-form deploys to https://feature-contact-form--acme.w7s.io/bookkeeping/. A repo named github.com/acme/acme can serve https://acme.w7s.io/.",
           "If the site does not deploy, check [Project Layouts](/docs/project-layouts/) and confirm the built output is in a supported folder such as dist, build, or out."
         ]
       },
       {
         heading: "Add your own domain",
         paragraphs: [
-          "The w7s.cloud URL is enough to test the site. For production, add a [CNAME](https://w7s.io/docs/custom-domains/) file to the deployed output with www.example.com, then point that DNS name to w7s.cloud.",
+          "The w7s.io URL is enough to test the site. For production, add a [CNAME](https://w7s.io/docs/custom-domains/) file to the deployed output with www.example.com, then point that DNS name to w7s.io.",
           "For safer ownership, add a TXT record such as _w7s.example.com with the GitHub repo value acme/bookkeeping.",
           "The exact instructions live in [Custom Domains](/docs/custom-domains/), while [Deploy From GitHub](/docs/deploy-from-github/) and [URLs And Routing](/docs/urls-and-routing/) explain the deploy workflow and default URL. The same GitHub-first workflow can later add backend routes, runtime values, storage, queues, schedules, workflows, logs, and [usage checks](/docs/usage-accounting/)."
         ]
@@ -535,16 +535,16 @@ jobs:
       {
         heading: "The live URL comes from GitHub",
         paragraphs: [
-          "A repo like github.com/acme/ai-made-site deploys from main or master to https://acme.w7s.cloud/ai-made-site/.",
-          "A branch named draft/new-services-page is served from https://draft-new-services-page--acme.w7s.cloud/ai-made-site/.",
-          "If the owner and repo names match, such as github.com/acme/acme, the deployment can serve https://acme.w7s.cloud/."
+          "A repo like github.com/acme/ai-made-site deploys from main or master to https://acme.w7s.io/ai-made-site/.",
+          "A branch named draft/new-services-page is served from https://draft-new-services-page--acme.w7s.io/ai-made-site/.",
+          "If the owner and repo names match, such as github.com/acme/acme, the deployment can serve https://acme.w7s.io/."
         ]
       },
       {
         heading: "Move to a normal business domain",
         paragraphs: [
-          "The W7S workflow can keep deploying from GitHub while the public site uses www.example.com or another non-w7s.cloud hostname.",
-          "Add a [CNAME](https://w7s.io/docs/custom-domains/) file to the deployed output, point the DNS [CNAME](https://w7s.io/docs/custom-domains/) to w7s.cloud, and add a TXT allowlist when you want the domain claim restricted to your owner or exact repository.",
+          "The W7S workflow can keep deploying from GitHub while the public site uses www.example.com or another non-w7s.io hostname.",
+          "Add a [CNAME](https://w7s.io/docs/custom-domains/) file to the deployed output, point the DNS [CNAME](https://w7s.io/docs/custom-domains/) to w7s.io, and add a TXT allowlist when you want the domain claim restricted to your owner or exact repository.",
           "Use [Custom Domains](/docs/custom-domains/) for the DNS setup, [URLs And Routing](/docs/urls-and-routing/) for the default URL rules, and [Deploy From GitHub](/docs/deploy-from-github/) for the workflow file. If the site becomes an app, the same repo can add backend routes, runtime values, storage, queues, schedules, workflows, logs, and [usage checks](/docs/usage-accounting/)."
         ]
       }
@@ -804,7 +804,7 @@ jobs:
       {
         heading: "Hosted is not the only mode",
         paragraphs: [
-          "The hosted `w7s.cloud` service is one W7S deployment. The same core can be deployed under your own domain, using your own Cloudflare account resources and GitHub repositories.",
+          "The hosted `w7s.io` service is one W7S deployment. The same core can be deployed under your own domain, using your own Cloudflare account resources and GitHub repositories.",
           "That gives teams a path many app platforms do not offer: start with the hosted service, then run the same style of cloud yourself when ownership, compliance, cost controls, or internal conventions require it.",
           "The important word is same. Self-hosting should not mean relearning the entire deploy story or rewriting every project around a private fork of your infrastructure."
         ]
@@ -864,7 +864,7 @@ jobs:
       {
         heading: "URLs and domains",
         paragraphs: [
-          "The default URL is based on the GitHub owner and repo, such as `https://owner.w7s.cloud/repo/`. A same-name repository can serve the owner root. Custom domains are declared with a [`CNAME`](https://w7s.io/docs/custom-domains/) file and verified through DNS ownership rules.",
+          "The default URL is based on the GitHub owner and repo, such as `https://owner.w7s.io/repo/`. A same-name repository can serve the owner root. Custom domains are declared with a [`CNAME`](https://w7s.io/docs/custom-domains/) file and verified through DNS ownership rules.",
           "That gives static sites a path from first deploy to custom domain without creating a separate app record by hand.",
           "The best migration test is boring: push a branch, confirm the generated URL, compare the rendered site, then move the domain only after the workflow is repeatable."
         ]
@@ -935,7 +935,7 @@ jobs:
         heading: "Branches become environments",
         paragraphs: [
           "Preview deploys are useful because they make review concrete. Instead of imagining what a branch will do, reviewers can open a URL and test the actual build.",
-          "`main` and `master` deploy to `production`. Other branches are normalized into DNS-safe environment names and served from branch-prefixed hosts like `https://feature-login--owner.w7s.cloud/repo/`.",
+          "`main` and `master` deploy to `production`. Other branches are normalized into DNS-safe environment names and served from branch-prefixed hosts like `https://feature-login--owner.w7s.io/repo/`.",
           "That gives reviewers a predictable URL without needing a platform dashboard to discover it."
         ]
       },

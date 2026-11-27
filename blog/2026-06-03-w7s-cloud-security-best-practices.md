@@ -5,9 +5,9 @@ slug: w7s-cloud-security-best-practices
 tags: [best-practices, security, cloud]
 ---
 
-Every `*.w7s.cloud` subdomain is an organization tenant.
+Every `*.w7s.io` subdomain is an organization tenant.
 
-That detail matters. It means `acme.w7s.cloud` and `example.w7s.cloud` may both
+That detail matters. It means `acme.w7s.io` and `example.w7s.io` may both
 run on W7S, but they belong to different GitHub organizations and must be
 treated as mutually untrusted.
 
@@ -20,12 +20,12 @@ The parent domain is shared. The trust boundary is the exact tenant origin.
 W7S Cloud uses this model:
 
 ```text
-w7s.cloud        marketing/root
-<org>.w7s.cloud  mutually untrusted organization tenant
+w7s.io        marketing/root
+<org>.w7s.io  mutually untrusted organization tenant
 ```
 
-There is no shared `admin.w7s.cloud`, `api.w7s.cloud`, `app.w7s.cloud`, or
-`uploads.w7s.cloud` inside the tenant wildcard namespace.
+There is no shared `admin.w7s.io`, `api.w7s.io`, `app.w7s.io`, or
+`uploads.w7s.io` inside the tenant wildcard namespace.
 
 If W7S needs a privileged control plane, it should live outside the tenant
 wildcard. If a tenant needs admin pages, API routes, previews, or uploads, those
@@ -40,8 +40,8 @@ The key rule is simple:
 Do not set cookies for the parent domain:
 
 ```http
-Set-Cookie: session=...; Domain=.w7s.cloud; Path=/
-Set-Cookie: session=...; Domain=w7s.cloud; Path=/
+Set-Cookie: session=...; Domain=.w7s.io; Path=/
+Set-Cookie: session=...; Domain=w7s.io; Path=/
 ```
 
 A parent-domain cookie can be sent to sibling tenants. That is the wrong shape
@@ -70,12 +70,12 @@ large cookies, often with the goal of exceeding request header limits or
 disrupting another host on the same parent domain.
 
 For W7S tenant subdomains, the first defense is the same as the cookie leakage
-defense: do not allow parent-domain cookies for `w7s.cloud`.
+defense: do not allow parent-domain cookies for `w7s.io`.
 
 Then add request limits at the edge:
 
 ```text
-<org>.w7s.cloud: reject Cookie headers over 8 KB
+<org>.w7s.io: reject Cookie headers over 8 KB
 ```
 
 When the platform controls cookie names, keep a small allowlist:
@@ -119,8 +119,8 @@ and sanitization in tenant code.
 That means these are separate:
 
 ```text
-https://acme.w7s.cloud
-https://example.w7s.cloud
+https://acme.w7s.io
+https://example.w7s.io
 ```
 
 The risk is not ordinary cross-tenant storage sharing. The risk is letting
@@ -165,8 +165,8 @@ W7S Cloud removes `Set-Cookie` headers that try to scope cookies to the
 configured base domain:
 
 ```http
-Domain=.w7s.cloud
-Domain=w7s.cloud
+Domain=.w7s.io
+Domain=w7s.io
 ```
 
 That protects against future tenant responses accidentally creating shared
@@ -191,7 +191,7 @@ routing, or request handling for another tenant.
 
 ## The Short Version
 
-For `*.w7s.cloud`, assume every sibling subdomain is hostile.
+For `*.w7s.io`, assume every sibling subdomain is hostile.
 
 Use host-only `__Host-` cookies, block parent-domain cookies, reject oversized
 cookie headers, enforce CSP, validate exact origins on mutating requests, and

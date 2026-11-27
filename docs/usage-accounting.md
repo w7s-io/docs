@@ -15,14 +15,14 @@ Repo events are also mirrored into owner-level and global aggregate rollups. Run
 Use the usage API with a GitHub Actions OIDC token for the target repo:
 
 ```sh
-curl "https://w7s.cloud/api/v1/usage/<owner>/<repo>?date=2026-05-26" \
+curl "https://w7s.io/api/v1/usage/<owner>/<repo>?date=2026-05-26" \
   -H "Authorization: Bearer $GITHUB_ACTIONS_OIDC_TOKEN"
 ```
 
 Include hourly platform records:
 
 ```sh
-curl "https://w7s.cloud/api/v1/usage/<owner>/<repo>?date=2026-05-26&include=hourly" \
+curl "https://w7s.io/api/v1/usage/<owner>/<repo>?date=2026-05-26&include=hourly" \
   -H "Authorization: Bearer $GITHUB_ACTIONS_OIDC_TOKEN"
 ```
 
@@ -38,7 +38,7 @@ Environment values are normalized the same way as deploy environments, so branch
 Read the effective limit policy without usage counters:
 
 ```sh
-curl "https://w7s.cloud/api/v1/limits/<owner>/<repo>" \
+curl "https://w7s.io/api/v1/limits/<owner>/<repo>" \
   -H "Authorization: Bearer $GITHUB_ACTIONS_OIDC_TOKEN"
 ```
 

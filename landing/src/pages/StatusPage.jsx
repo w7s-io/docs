@@ -10,7 +10,7 @@ import {
   XCircle,
 } from "lucide-react";
 
-const STATUS_API_URL = "https://w7s.cloud/api/v1/status";
+const STATUS_API_URL = "https://w7s.io/api/v1/status";
 
 const STATUS_META = {
   operational: {

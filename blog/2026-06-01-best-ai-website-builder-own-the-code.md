@@ -112,26 +112,26 @@ github.com/acme/landing-page
 the production URL is:
 
 ```text
-https://acme.w7s.cloud/landing-page/
+https://acme.w7s.io/landing-page/
 ```
 
 That URL is available after a successful deploy from `main` or `master`. Branches get their own preview-style environments. For example, a branch named `experiment/pricing-page` is normalized into `experiment-pricing-page` and served at:
 
 ```text
-https://experiment-pricing-page--acme.w7s.cloud/landing-page/
+https://experiment-pricing-page--acme.w7s.io/landing-page/
 ```
 
 If the repository is named the same as the owner, for example `github.com/acme/acme`, it can serve:
 
 ```text
-https://acme.w7s.cloud/
+https://acme.w7s.io/
 ```
 
 That is the key difference from many builder-first workflows: the repository is the project identity. The default URL, deploy history, future edits, and automation all start from GitHub. Read [URLs And Routing](/docs/urls-and-routing/) for the exact rules and [Deploy From GitHub](/docs/deploy-from-github/) for the action setup.
 
 ## Using a Real Domain
 
-Owning the code should not force you to keep a `w7s.cloud` address. You can add your own hostname with a [`CNAME`](https://w7s.io/docs/custom-domains/) file in the deployed output:
+Owning the code should not force you to keep a `w7s.io` address. You can add your own hostname with a [`CNAME`](https://w7s.io/docs/custom-domains/) file in the deployed output:
 
 ```text title="CNAME"
 www.example.com
@@ -142,7 +142,7 @@ Then point that hostname to W7S in DNS:
 ```text
 Type: CNAME
 Name: www
-Target: w7s.cloud
+Target: w7s.io
 Proxy: enabled
 ```
 

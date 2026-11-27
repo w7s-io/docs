@@ -6,18 +6,18 @@ description: Security best practices for apps deployed on W7S, including tenant 
 
 This page is for developers deploying frontend and backend applications on W7S.
 
-W7S Cloud serves organization deployments from `*.w7s.cloud`.
+W7S Cloud serves organization deployments from `*.w7s.io`.
 
 Each subdomain is a separate organization tenant. Tenants are mutually untrusted,
 even though they share the same parent domain.
 
 ```text
-w7s.cloud        marketing/root
-<org>.w7s.cloud  organization tenant
+w7s.io        marketing/root
+<org>.w7s.io  organization tenant
 ```
 
-Do not treat sibling subdomains as trusted. `acme.w7s.cloud` and
-`example.w7s.cloud` belong to different GitHub organizations and must be handled
+Do not treat sibling subdomains as trusted. `acme.w7s.io` and
+`example.w7s.io` belong to different GitHub organizations and must be handled
 as separate security boundaries.
 
 ## Tenant isolation
@@ -25,15 +25,15 @@ as separate security boundaries.
 Use the exact origin as the trust boundary:
 
 ```text
-https://<org>.w7s.cloud
+https://<org>.w7s.io
 ```
 
 Avoid designs that rely on the shared parent domain:
 
 - Do not use parent-domain cookies for auth.
-- Do not trust requests because they came from another `*.w7s.cloud` subdomain.
+- Do not trust requests because they came from another `*.w7s.io` subdomain.
 - Do not share browser storage assumptions across tenants.
-- Do not build authorization logic that accepts every `*.w7s.cloud` origin.
+- Do not build authorization logic that accepts every `*.w7s.io` origin.
 - Do not mix unrelated applications with different trust levels on the same
   tenant hostname unless they are designed to share the same users and storage.
 - For production custom-domain apps, consider `routing.defaultDomain=false`.
@@ -42,14 +42,14 @@ If your application needs admin pages, API routes, previews, or uploads, prefer
 tenant-owned paths:
 
 ```text
-https://<org>.w7s.cloud/admin/
-https://<org>.w7s.cloud/api/
+https://<org>.w7s.io/admin/
+https://<org>.w7s.io/api/
 ```
 
 For scriptable uploaded content, use a separate content domain when possible.
 
 For production apps with a custom domain, consider disabling the default
-`w7s.cloud` route so the app has one canonical origin:
+`w7s.io` route so the app has one canonical origin:
 
 ```json title="w7s.json"
 {
@@ -60,7 +60,7 @@ For production apps with a custom domain, consider disabling the default
 ```
 
 This requires a [`CNAME`](https://w7s.io/docs/custom-domains/) custom domain and prevents the same deployment from also
-being served from `https://<org>.w7s.cloud/...`.
+being served from `https://<org>.w7s.io/...`.
 
 ## Cookie leakage
 
@@ -69,8 +69,8 @@ Cookie leakage can happen when a cookie is scoped to the shared parent domain.
 Avoid:
 
 ```http
-Set-Cookie: session=...; Domain=.w7s.cloud; Path=/
-Set-Cookie: session=...; Domain=w7s.cloud; Path=/
+Set-Cookie: session=...; Domain=.w7s.io; Path=/
+Set-Cookie: session=...; Domain=w7s.io; Path=/
 ```
 
 Those cookies can be sent to sibling tenant subdomains.
@@ -102,7 +102,7 @@ causing requests to exceed header limits or break your backend routes.
 
 Best practices:
 
-- Never set cookies for `.w7s.cloud`.
+- Never set cookies for `.w7s.io`.
 - Keep cookie values small.
 - Reject oversized `Cookie` headers in your backend before doing expensive work.
 - Keep an allowlist of expected cookie names when your app controls them.
@@ -161,8 +161,8 @@ headers where supported.
 Browser storage is scoped to the exact origin, so these are separate:
 
 ```text
-https://acme.w7s.cloud
-https://example.w7s.cloud
+https://acme.w7s.io
+https://example.w7s.io
 ```
 
 The main risk is trusting browser storage too much or letting untrusted code run
@@ -199,7 +199,7 @@ if (mutates && origin && origin !== expectedOrigin) {
 }
 ```
 
-Do not allow requests just because the origin ends in `.w7s.cloud`.
+Do not allow requests just because the origin ends in `.w7s.io`.
 
 For automation APIs, prefer bearer tokens or signed requests instead of browser
 cookies.
@@ -263,7 +263,7 @@ and misconfiguration before they become larger incidents.
 Before treating a deployment as production-ready:
 
 - Use host-only `__Host-` cookies for sessions.
-- Do not set `Domain=.w7s.cloud` or `Domain=w7s.cloud`.
+- Do not set `Domain=.w7s.io` or `Domain=w7s.io`.
 - Use `routing.defaultDomain=false` when production traffic should only use a
   custom domain.
 - Reject oversized cookie headers in backend routes.

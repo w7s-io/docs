@@ -196,7 +196,7 @@ W7S turns branch names into environment names and derives predictable URLs from 
 
 Netlify's current public pricing is credit-based. Its pricing page lists a Free plan with a monthly credit limit, Personal and Pro monthly plans, Enterprise custom pricing, and credit usage for production deploys, compute, bandwidth, web requests, and other platform work.
 
-W7S is free to start on `w7s.cloud` without a W7S account, credit card, or separate cloud setup. The hosted service is designed so small apps can deploy, test, demo, and share before billing matters. When apps get meaningful traffic, the W7S model is intended to be usage-based instead of a mandatory subscription just to keep an app online.
+W7S is free to start on `w7s.io` without a W7S account, credit card, or separate cloud setup. The hosted service is designed so small apps can deploy, test, demo, and share before billing matters. When apps get meaningful traffic, the W7S model is intended to be usage-based instead of a mandatory subscription just to keep an app online.
 
 The difference is not only price. It is what gets priced. W7S tries to keep the pricing conversation aligned with app primitives: runtime requests, CPU, storage, DB rows, queues, stateful work, logs, and W7S platform overhead.
 

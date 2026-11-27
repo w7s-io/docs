@@ -1,7 +1,7 @@
 const CANONICAL_ORIGIN = "https://w7s.io";
 const WWW_HOST = "www.w7s.io";
 const STATUS_PATH = "/status.json";
-const STATUS_API_URL = "https://w7s.cloud/api/v1/status";
+const STATUS_API_URL = "https://w7s.io/api/v1/status";
 
 const statusHeaders = {
   "access-control-allow-origin": "*",

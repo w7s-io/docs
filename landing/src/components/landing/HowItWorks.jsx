@@ -2,11 +2,11 @@ import { GitFork, FileCode2, GitCommit, Globe } from "lucide-react";
 import W7SCloudLink from "./W7SCloudLink";
 
 function LinkedCodeText({ text, className }) {
-  if (!text.includes("w7s.cloud")) {
+  if (!text.includes("w7s.io")) {
     return text;
   }
 
-  const parts = text.split("w7s.cloud");
+  const parts = text.split("w7s.io");
   return parts.map((part, idx) => (
     <span key={`${part}-${idx}`}>
       {part}
@@ -59,10 +59,10 @@ const STEPS = [
         >
           CNAME file
         </a>{" "}
-        and point DNS at w7s.cloud.
+        and point DNS at w7s.io.
       </>
     ),
-    code: "https://<your-github>.w7s.cloud/nodepad\ncustom.domain.com + CNAME file -> w7s.cloud",
+    code: "https://<your-github>.w7s.io/nodepad\ncustom.domain.com + CNAME file -> w7s.io",
     span: "col-span-12 md:col-span-5",
     highlight: true,
   },

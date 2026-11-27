@@ -9,8 +9,8 @@ W7S can provision a serverless DB for a JavaScript/TypeScript native backend. De
 The full Drizzle example is available here:
 
 - GitHub: [w7s-io/example-serverless-database](https://github.com/w7s-io/example-serverless-database)
-- Live app: [w7s-io.w7s.cloud/example-serverless-database](https://w7s-io.w7s.cloud/example-serverless-database/)
-- Live notes API: [w7s-io.w7s.cloud/example-serverless-database/api/notes](https://w7s-io.w7s.cloud/example-serverless-database/api/notes)
+- Live app: [w7s-io.w7s.io/example-serverless-database](https://w7s-io.w7s.io/example-serverless-database/)
+- Live notes API: [w7s-io.w7s.io/example-serverless-database/api/notes](https://w7s-io.w7s.io/example-serverless-database/api/notes)
 
 ## Declare The Database
 
