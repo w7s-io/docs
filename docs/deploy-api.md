@@ -4,7 +4,7 @@ title: Deploy API
 description: Low-level deploy API used by the W7S GitHub Action.
 ---
 
-Most users should deploy with `w7s-io/w7s-cloud@v1`. The deploy action calls the W7S deploy API.
+Most users should deploy with `w7s-io/w7s-deploy@v1`. The deploy action calls the W7S deploy API.
 
 ## Endpoint
 

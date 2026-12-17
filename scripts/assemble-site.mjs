@@ -377,7 +377,7 @@ const writeLlmsTxt = (articles) => {
 W7S is for static frontends, JavaScript/TypeScript native backends, and fullstack apps that should deploy directly from a repository workflow. W7S Cloud deploys use GitHub Actions OIDC instead of a separate W7S account, card, dashboard, or cloud setup. The deployment workflow is the control plane.
 
 Important notes:
-- Hosted W7S Cloud deploys use the \`w7s-io/w7s-cloud@v1\` GitHub Action.
+- Hosted W7S Cloud deploys use the \`w7s-io/w7s-deploy@v1\` GitHub Action.
 - Public hosted app URLs use \`https://<github-owner>.w7s.io/<repo-name>\`.
 - Custom domains are declared with a \`CNAME\` file and DNS pointing at W7S.
 - The same open source core can be self-hosted.
@@ -394,7 +394,7 @@ Important notes:
 ## Key Resources
 
 - [W7S Core](https://github.com/w7s-io/w7s-core): Open source deployment runtime and management plane.
-- [W7S Cloud GitHub Action](https://github.com/w7s-io/w7s-cloud): GitHub Action used for hosted W7S deploys.
+- [W7S Cloud GitHub Action](https://github.com/w7s-io/w7s-deploy): GitHub Action used for hosted W7S deploys.
 - [Example fullstack TypeScript app](https://github.com/w7s-io/example-fullstack-ts): Example repository for a frontend plus native backend.
 - [Nodepad demo starter](https://github.com/guerrerocarlos/nodepad): Starter app referenced by the landing page quickstart.
 

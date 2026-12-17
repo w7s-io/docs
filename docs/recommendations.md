@@ -27,21 +27,21 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
         with:
           usage-check-only: true
 ```
 
 This workflow does not check out the repo, install dependencies, build, package, or deploy. It only asks W7S for the current day's usage for the repository, including hourly platform-synced direct resource usage when available.
 
-If the app is near or over a quota or free-tier limit, or W7S has suspended the app until the next UTC day, `w7s-io/w7s-cloud@v1` writes a GitHub Actions summary and opens or updates one GitHub issue for the repo/environment.
+If the app is near or over a quota or free-tier limit, or W7S has suspended the app until the next UTC day, `w7s-io/w7s-deploy@v1` writes a GitHub Actions summary and opens or updates one GitHub issue for the repo/environment.
 
 `issues: write` is only needed so the workflow can create or update that warning issue.
 
 For non-production environments, pass the W7S environment explicitly:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   with:
     usage-check-only: true
     environment: staging
@@ -53,7 +53,7 @@ See [Usage Accounting](./usage-accounting.md) for the tracked metrics, current l
 
 ## Best practices
 
-Keep deploy workflows simple: check out the repository before `w7s-io/w7s-cloud@v1` so push and manual runs always upload the current app archive.
+Keep deploy workflows simple: check out the repository before `w7s-io/w7s-deploy@v1` so push and manual runs always upload the current app archive.
 
 For custom domains, keep a single `CNAME` file with the production hostname, such as `app.example.com`. W7S uses that hostname on `main` and automatically derives branch hostnames such as `dev--app.example.com`, so branch previews stay isolated without editing `CNAME` per branch. Create DNS records for the branch-prefixed hostnames you plan to use.
 

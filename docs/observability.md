@@ -143,7 +143,7 @@ Example response:
 
 ## Backend logs in GitHub Actions
 
-Use `w7s-io/w7s-cloud@v1` with `logs-check-only: true` to fetch recent logs into a workflow run without deploying:
+Use `w7s-io/w7s-deploy@v1` with `logs-check-only: true` to fetch recent logs into a workflow run without deploying:
 
 ```yaml
 name: Logs
@@ -159,7 +159,7 @@ jobs:
   logs:
     runs-on: ubuntu-latest
     steps:
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
         with:
           logs-check-only: true
           logs-hours: 1

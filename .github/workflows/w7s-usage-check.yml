@@ -13,6 +13,6 @@ jobs:
   check:
     runs-on: ubuntu-latest
     steps:
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
         with:
           usage-check-only: true

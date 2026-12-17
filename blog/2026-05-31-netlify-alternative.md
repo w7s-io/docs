@@ -88,7 +88,7 @@ jobs:
           node-version: 22
       - run: npm ci
       - run: npm run build
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 The workflow can run tests, generate assets, build multiple packages, run migrations, package a specific directory, and deploy only after the checks you choose.

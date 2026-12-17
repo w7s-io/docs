@@ -18,7 +18,7 @@ The public hosted service uses:
 https://<github-owner>.w7s.io/<repo>/
 ```
 
-Your self-hosted cloud uses the same GitHub-token authorization model, the same `w7s-io/w7s-cloud@v1` deploy action, and the same app repository layout.
+Your self-hosted cloud uses the same GitHub-token authorization model, the same `w7s-io/w7s-deploy@v1` deploy action, and the same app repository layout.
 
 ## What You Run
 
@@ -200,7 +200,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
         with:
           deploy-url: https://example.com/api/v1/deploy
 ```

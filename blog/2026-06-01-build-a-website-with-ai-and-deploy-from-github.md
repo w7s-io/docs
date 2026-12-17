@@ -112,7 +112,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 Commit the file and push to `main`. GitHub will open an Actions run, check out your repository, and call W7S. You can also run it manually from the GitHub Actions tab because the workflow includes `workflow_dispatch`.
@@ -128,7 +128,7 @@ steps:
       cache: npm
   - run: npm ci
   - run: npm run build
-  - uses: w7s-io/w7s-cloud@v1
+  - uses: w7s-io/w7s-deploy@v1
 ```
 
 ## Step 5: Open the W7S URL

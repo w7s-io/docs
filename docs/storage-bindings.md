@@ -76,7 +76,7 @@ W7S applies `.sql` files in sorted order. Applied migration filenames are tracke
 Names listed in `vars` and `secrets` are collected automatically by the official GitHub Action when those values are present in the workflow environment:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   env:
     PUBLIC_API_KEY: ${{ vars.PUBLIC_API_KEY }}
     PRIVATE_API_KEY: ${{ secrets.PRIVATE_API_KEY }}
@@ -85,7 +85,7 @@ Names listed in `vars` and `secrets` are collected automatically by the official
 You can also pass names directly:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   env:
     PUBLIC_API_KEY: ${{ vars.PUBLIC_API_KEY }}
   with:

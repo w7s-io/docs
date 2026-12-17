@@ -190,7 +190,7 @@ See [Backend Workflows](./backend-workflows.md) for copy-pasteable examples show
 - GitHub: [w7s-io/example-usage-check](https://github.com/w7s-io/example-usage-check)
 - Live app endpoint: [w7s-io.w7s.io/example-usage-check](https://w7s-io.w7s.io/example-usage-check/)
 
-This example deploys a tiny static app and includes a separate scheduled workflow that runs `w7s-io/w7s-cloud@v1` with `usage-check-only: true`. That reads usage and limit status without redeploying the app.
+This example deploys a tiny static app and includes a separate scheduled workflow that runs `w7s-io/w7s-deploy@v1` with `usage-check-only: true`. That reads usage and limit status without redeploying the app.
 
 See [Usage Accounting](./usage-accounting.md) for the API response shape and limit behavior.
 
@@ -206,7 +206,7 @@ This example emits `console.log`, `console.warn`, `console.error`, and an intent
 See [Observability](./observability.md) for copy-pasteable examples showing:
 
 - fetching platform analytics with curl;
-- fetching logs with `w7s-io/w7s-cloud@v1`;
+- fetching logs with `w7s-io/w7s-deploy@v1`;
 - fetching logs with curl;
 - the JSON shape returned by the logs API;
 - filtering by log kind and level.
@@ -221,12 +221,12 @@ This docs repo is itself deployed through W7S:
 - Docs: [w7s.io/docs](https://w7s.io/docs/)
 - Redirect: [www.w7s.io](https://www.w7s.io/)
 
-It builds the landing frontend from `landing/`, builds the docs with Docusaurus, assembles them into the generated `build/` directory, and deploys with `w7s-io/w7s-cloud@v1`.
+It builds the landing frontend from `landing/`, builds the docs with Docusaurus, assembles them into the generated `build/` directory, and deploys with `w7s-io/w7s-deploy@v1`.
 
 The repo uses the same GitHub Actions deployment flow documented here: install dependencies, build the site, then deploy with the W7S action.
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
 ```
 
 Its [`static/CNAME`](https://w7s.io/docs/custom-domains/) file declares the canonical apex host and the `www` redirect host:

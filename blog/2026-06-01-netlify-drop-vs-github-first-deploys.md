@@ -61,7 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 For a plain HTML, CSS, and JavaScript site, that can be enough. For a project that needs a build, add install and build steps before the W7S action.

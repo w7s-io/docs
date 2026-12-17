@@ -29,7 +29,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 The action packages the repository, sends it to `https://w7s.io/api/v1/deploy`, and includes the repository, branch, and commit metadata.
@@ -44,7 +44,7 @@ After a successful deploy, the action checks that repo's W7S usage for the deplo
 `issues: write` is only used for W7S usage warning issues. If you want summary-only warnings, remove that permission and set:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   with:
     usage-warnings-issue: false
 ```
@@ -79,7 +79,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
         with:
           telegram-chat-id: "123456789"
           telegram-events: deploy_success,deploy_warning,deploy_error,app_suspended,payment_request
@@ -89,7 +89,7 @@ jobs:
 Add that chat id to the deploy step:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   with:
     telegram-chat-id: "123456789"
     telegram-events: deploy_success,deploy_warning,deploy_error,app_suspended,payment_request
@@ -112,7 +112,7 @@ steps:
       cache: npm
   - run: npm ci
   - run: npm run build
-  - uses: w7s-io/w7s-cloud@v1
+  - uses: w7s-io/w7s-deploy@v1
 ```
 
 ## Deploy a subdirectory
@@ -120,7 +120,7 @@ steps:
 If your deployable output lives in a staging directory, use `working-directory`:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   with:
     working-directory: build
 ```
@@ -141,7 +141,7 @@ Declare values in `w7s.json`:
 Then expose them to the deploy step:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   env:
     PUBLIC_API_KEY: ${{ vars.PUBLIC_API_KEY }}
     PRIVATE_API_KEY: ${{ secrets.PRIVATE_API_KEY }}

@@ -126,7 +126,7 @@ const config: Config = {
           position: 'right',
         },
         {
-          href: 'https://github.com/w7s-io/w7s-cloud',
+          href: 'https://github.com/w7s-io/w7s-deploy',
           label: 'Deploy Action',
           position: 'right',
         },
@@ -149,7 +149,7 @@ const config: Config = {
           title: 'GitHub',
           items: [
             {label: 'W7S Core', href: 'https://github.com/w7s-io/w7s-core'},
-            {label: 'Deploy Action', href: 'https://github.com/w7s-io/w7s-cloud'},
+            {label: 'Deploy Action', href: 'https://github.com/w7s-io/w7s-deploy'},
             {label: 'Examples', href: 'https://github.com/w7s-io/example-fullstack-ts'},
           ],
         },

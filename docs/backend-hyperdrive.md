@@ -64,7 +64,7 @@ export default {
 };
 ```
 
-Because W7S does not install dependencies or bundle apps during deploy, run your build in GitHub Actions before `w7s-io/w7s-cloud@v1`.
+Because W7S does not install dependencies or bundle apps during deploy, run your build in GitHub Actions before `w7s-io/w7s-deploy@v1`.
 
 ## Compatibility flags
 

@@ -286,7 +286,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1`
+      - uses: w7s-io/w7s-deploy@v1`
       },
       {
         heading: "AI creates speed, GitHub creates ownership",
@@ -522,7 +522,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1`
+      - uses: w7s-io/w7s-deploy@v1`
       },
       {
         heading: "Keep what matters",
@@ -590,7 +590,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1`
+      - uses: w7s-io/w7s-deploy@v1`
       },
       {
         heading: "The beginner-friendly recommendation",

@@ -163,7 +163,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 That gives you a scheduled automation with code review, deployment history, logs, health metadata, and repository-owned configuration.

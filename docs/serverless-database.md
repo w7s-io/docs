@@ -182,7 +182,7 @@ jobs:
       - run: npm ci
       - run: npm run check
 
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 ## When To Use It

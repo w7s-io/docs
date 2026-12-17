@@ -69,7 +69,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 Commit the file.
@@ -105,7 +105,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 This says: check out the code, install Node, install dependencies, build the project, then deploy.

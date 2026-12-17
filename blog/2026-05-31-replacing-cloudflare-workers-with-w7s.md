@@ -108,7 +108,7 @@ That is good for direct control. W7S makes GitHub Actions the default release bo
     node-version: 22
 - run: npm ci
 - run: npm run build
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
 ```
 
 The deploy token is the GitHub token. The archive comes from CI. The platform verifies repository identity and publishes the app.

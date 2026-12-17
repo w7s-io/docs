@@ -34,7 +34,7 @@ const STEPS = [
     icon: FileCode2,
     title: "The workflow is already there",
     desc: "One file. Five lines that matter. Uses GitHub Actions OIDC, not a W7S API key.",
-    code: "permissions:\n  id-token: write\n  contents: read\n\nuses: w7s-io/w7s-cloud@v1",
+    code: "permissions:\n  id-token: write\n  contents: read\n\nuses: w7s-io/w7s-deploy@v1",
     span: "col-span-12 md:col-span-7",
   },
   {

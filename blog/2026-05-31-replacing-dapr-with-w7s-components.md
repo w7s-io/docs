@@ -454,7 +454,7 @@ Declare the values the backend expects:
 Pass them from GitHub Actions:
 
 ```yaml title=".github/workflows/deploy.yml"
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   env:
     PUBLIC_STRIPE_KEY: ${{ vars.PUBLIC_STRIPE_KEY }}
     STRIPE_SECRET_KEY: ${{ secrets.STRIPE_SECRET_KEY }}

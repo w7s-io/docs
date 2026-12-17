@@ -18,9 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
-      - uses: w7s-io/w7s-cloud@v1`;
+      - uses: w7s-io/w7s-deploy@v1`;
 
-const W7S_ACTION = "w7s-io/w7s-cloud@v1";
+const W7S_ACTION = "w7s-io/w7s-deploy@v1";
 const W7S_STEP_LINES = new Set([
   `      - uses: ${W7S_ACTION}`,
   "  id-token: write",

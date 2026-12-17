@@ -106,7 +106,7 @@ jobs:
           node-version: 22
       - run: npm ci
       - run: npm run build
-      - uses: w7s-io/w7s-cloud@v1
+      - uses: w7s-io/w7s-deploy@v1
 ```
 
 The practical advantage is control. Build commands, checks, generated files, deploy directory, environment inputs, and deployment permissions are all normal workflow code.

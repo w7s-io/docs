@@ -209,7 +209,7 @@ exceeded  above 100%
 
 Non-`ok` metrics are also listed in `warnings` for simpler dashboards and CLI output. Requests that would push a metric above its effective daily limit return HTTP `429`.
 
-The `w7s-io/w7s-cloud@v1` GitHub Action reads this API after a successful deploy. When warnings exist, it adds them to the GitHub Actions summary and opens or updates one GitHub issue for that repo/environment.
+The `w7s-io/w7s-deploy@v1` GitHub Action reads this API after a successful deploy. When warnings exist, it adds them to the GitHub Actions summary and opens or updates one GitHub issue for that repo/environment.
 
 Issue notifications require this workflow permission:
 
@@ -225,7 +225,7 @@ Set `usage-warnings-issue: false` on the action to keep warnings in the workflow
 Daily quota checks can run the action in usage-check-only mode from a separate workflow:
 
 ```yaml
-- uses: w7s-io/w7s-cloud@v1
+- uses: w7s-io/w7s-deploy@v1
   with:
     usage-check-only: true
 ```

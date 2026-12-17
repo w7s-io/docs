@@ -11,7 +11,7 @@ const COMMANDS = [
 
 const OUTPUT = [
   "› Run actions/checkout@v5",
-  "› Run w7s-io/w7s-cloud@v1",
+  "› Run w7s-io/w7s-deploy@v1",
   "› Verifying GitHub OIDC claims... ok",
   "› Uploading deploy archive to W7S Cloud (12.4 kB)...",
   "› Provisioning edge runtime...",
